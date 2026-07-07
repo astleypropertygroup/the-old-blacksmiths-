@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: the-old-blacksmiths
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: AIRBNB_ICAL_URL
+        sync: false
+      - key: BOOKING_ICAL_URL
+        sync: false
